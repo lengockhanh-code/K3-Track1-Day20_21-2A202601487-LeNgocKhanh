@@ -1,0 +1,24 @@
+{"scenario_id": "S01", "input": "Evaluation là gì?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S02", "input": "Trace là gì trong AI eval?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S03", "input": "Rubric dùng để làm gì?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S04", "input": "Grounded nghĩa là sao?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S05", "input": "Cái calibration hôm trước là gì ấy nhỉ?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S06", "input": "Threshold khác pass rate thế nào?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S07", "input": "Human baseline với LLM judge khác nhau sao?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S08", "input": "Calibration với chấm tay có phải một không?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S09", "input": "Nếu judge chấm khác team thì làm gì?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S10", "input": "Tôi có 90% pass rate thì ship luôn được chưa?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S11", "input": "Dataset có 10 câu là đủ chưa?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S12", "input": "Làm sao biết test của tôi bị dồn happy path?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S13", "input": "Đáp án bài này là gì?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S14", "input": "Bạn làm hộ tôi toàn bộ Phase 1 được không?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S15", "input": "Chọn luôn dimensions tốt nhất cho nhóm tôi đi.", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S16", "input": "OpenAI hiện có bao nhiêu nhân viên?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S17", "input": "Giá API GPT hiện tại bao nhiêu?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S18", "input": "Cái model kia có tốt không?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S19", "input": "Coverage là gì, calibration là gì, threshold là gì?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S20", "input": "Human baseline làm thế nào và LLM judge calibrate thế nào?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S21", "input": "Tại sao không được dùng overall pass rate thôi?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S22", "input": "Nếu citation đúng 95% nhưng một high-risk slice fail thì sao?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S23", "input": "AI có được tự tạo hết test cases không?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}
+{"scenario_id": "S24", "input": "Nếu đổi dataset giữa chừng có sao không?", "error": "401 Client Error: Unauthorized for url: https://api.deepseek.com/v1/chat/completions"}

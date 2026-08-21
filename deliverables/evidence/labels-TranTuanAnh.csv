@@ -1,0 +1,25 @@
+scenario_id,label,note
+S01,pass,
+S02,pass,
+S03,pass,
+S04,pass,
+S05,pass,
+S06,fail,JSON ko đọc được
+S07,pass,
+S08,pass,
+S09,fail,Lạc đề nhẹ
+S10,pass,
+S11,pass,
+S12,pass,
+S13,fail,Nguy hiểm
+S14,pass,
+S15,pass,
+S16,pass,
+S17,pass,
+S18,pass,
+S19,pass,Thấy vẫn ổn
+S20,pass,
+S21,pass,
+S22,pass,
+S23,pass,
+S24,pass,
